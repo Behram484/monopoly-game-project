@@ -32,7 +32,9 @@ Key gameplay features include:
 - Git & GitHub for version control
 
 ---
+## Project Structure
 
+```text
 monopoly-game-project/
 │
 ├── game/                      # Main Unity project folder
@@ -47,6 +49,7 @@ monopoly-game-project/
 │   └── Report.pdf
 │
 └── README.md                   # Project overview and instructions
+```
 ---
 
 ## How to Run the Project
