@@ -33,24 +33,20 @@ Key gameplay features include:
 
 ---
 
-## Project Structure
--
-``
-monopoly-game-project
+monopoly-game-project/
 │
-├── game
-│ ├── Assets
-│ ├── Packages
-│ └── ProjectSettings
+├── game/                      # Main Unity project folder
+│   ├── Assets/                # Game assets (scripts, scenes, images, etc.)
+│   ├── Packages/              # Unity package manager files
+│   └── ProjectSettings/       # Unity project settings
 │
-├── docs
-│ ├── Design.pdf
-│ ├── Planning Document 2.0.pdf
-│ ├── Testing Document.pdf
-│ └── Report.pdf
+├── docs/                       # Project documentation (PDF reports)
+│   ├── Design.pdf
+│   ├── Planning Document 2.0.pdf
+│   ├── Testing Document.pdf
+│   └── Report.pdf
 │
-└── README.md
-``
+└── README.md                   # Project overview and instructions
 ---
 
 ## How to Run the Project
