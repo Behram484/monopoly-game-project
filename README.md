@@ -34,9 +34,7 @@ Key gameplay features include:
 ---
 
 ## Project Structure
----
 
-``
 monopoly-game-project
 │
 ├── game
@@ -51,7 +49,6 @@ monopoly-game-project
 │ └── Report.pdf
 │
 └── README.md
-``
 
 ---
 
@@ -62,7 +59,8 @@ monopoly-game-project
 3. Clone the repository:
 git clone https://github.com/Behram484/monopoly-game-project.git
 
-4. Open Unity Hub
+
+4. Open **Unity Hub**
 5. Select **Add Project**
 6. Choose the `game` folder inside the repository
 7. Open the project in Unity
