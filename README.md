@@ -34,7 +34,8 @@ Key gameplay features include:
 ---
 
 ## Project Structure
-
+-
+``
 monopoly-game-project
 │
 ├── game
@@ -49,7 +50,7 @@ monopoly-game-project
 │ └── Report.pdf
 │
 └── README.md
-
+``
 ---
 
 ## How to Run the Project
